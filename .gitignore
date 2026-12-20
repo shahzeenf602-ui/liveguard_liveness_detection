@@ -1,0 +1,13 @@
+# virtual environment and caches
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# runtime output - contains the secret HMAC key and local session data
+logs/
+reports/
+test_data/
+
+# personal preparation notes (not part of the submission)
+private/
